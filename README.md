@@ -1,6 +1,7 @@
 # AW IAM & EC2 Access Control 
 
-## create user guoup
+## create guoup
+
 ![inter](./image/usergroup.png)
 
 ![inter](./image/usergroup2.png)
